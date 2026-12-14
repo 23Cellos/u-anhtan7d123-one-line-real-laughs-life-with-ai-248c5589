@@ -20,7 +20,14 @@ def main() -> None:
     else:
         target = Path("entry.txt")
 
-    target.write_text(ENTRY, encoding="utf-8")
+    try:
+        target.write_text(ENTRY, encoding="utf-8")
+    except OSError:
+        # /output looked writable but the write failed (e.g. permissions
+        # changed); fall back to ./entry.txt rather than losing the entry.
+        if target == Path("entry.txt"):
+            raise
+        Path("entry.txt").write_text(ENTRY, encoding="utf-8")
     print(ENTRY)
 
 
