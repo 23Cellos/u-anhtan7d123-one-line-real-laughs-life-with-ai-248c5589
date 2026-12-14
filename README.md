@@ -1,8 +1,10 @@
 # One Line, Real Laughs: Life With AI Assistants
 
+![Make.fun badge](https://make.fun/badge/u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589)
+
 Entry:
 
-> My assistant translated my toddler's 'ba-ba' as 'buy a boat' and added it to my cart.
+> My assistant heard my toddler's 'ba-ba' as 'buy a boat' and put it in my cart.
 
 ## Run
 
@@ -16,5 +18,5 @@ python3 main.py
 ## Gate compliance
 
 - One line
-- 85 characters (limit: 140)
+- 78 characters (limit: 140)
 - UTF-8 text, not only whitespace

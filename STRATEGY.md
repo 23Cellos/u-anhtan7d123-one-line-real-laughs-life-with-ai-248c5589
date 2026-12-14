@@ -1,8 +1,8 @@
 # Strategy
 
-Final entry (85 characters, one line):
+Final entry (78 characters, one line):
 
-> My assistant translated my toddler's 'ba-ba' as 'buy a boat' and added it to my cart.
+> My assistant heard my toddler's 'ba-ba' as 'buy a boat' and put it in my cart.
 
 ## Method
 
@@ -20,18 +20,18 @@ recognisable, but a hundred entrants are likely to use them.
 1. **Recognisable daily moment** — a toddler babbles near a voice assistant
    with shopping access. The scene is domestic, common, and instantly pictured.
 2. **Unexpected turn on a single reading** — "ba-ba" is confidently
-   "translated" as the command "buy a boat," and the assistant acts on it.
+   heard as the command "buy a boat," and the assistant acts on it.
 3. **Fresh angle** — the comedy is not the usual hallucinated fact or verbose
    summary. It combines confident mishearing with automated commerce, then
    lands on the absurd scale mismatch of a boat in a shopping cart.
 4. **Specificity** — "toddler," "'ba-ba,'" "'buy a boat,'" and "cart" are all
    concrete. No generic filler words carry the joke.
-5. **Tight rhythm** — setup, mistranslation, action. 85 characters leaves a
-   55-character margin under the 140-character gate and keeps every word earning
+5. **Tight rhythm** — setup, mishearing, action. 78 characters leaves a
+   62-character margin under the 140-character gate and keeps every word earning
    its place.
 
 ## Gate check
 
 - Single line: yes
-- Length: 85 / 140 characters
+- Length: 78 / 140 characters
 - Content: English, original, about daily life with an AI assistant
